@@ -1,0 +1,101 @@
+{
+  "name": "Turkey Economic Crisis 2023",
+  "description": "30-week simulation of the 2023 Turkish inflation crisis. Based on real documented timeline: inflation peaked at 85.5% (Oct 2022), TL lost 44% vs USD in 2021 alone, TCMB raised rates 500bp in May 2023, protests emerged Q2 2023.",
+  "duration_ticks": 30,
+  "events": {
+    "1":  "Central Bank holds rates at 8.5% despite inflation at 57%. TL hits record low of 19.2 per dollar. Economists warn of accelerating price spiral.",
+    "2":  "Supermarket chains begin limiting purchases of sugar, sunflower oil and flour to 2kg per customer. Panic buying reported in Istanbul and Ankara.",
+    "3":  "TL falls another 4% this week — now 20.1 per dollar. Imported goods including electronics, medicine and fuel spike 15-25% in price.",
+    "4":  "TÜİK announces monthly CPI at 4.8% — annualized inflation now 61.5%. Real wages for minimum wage workers down 30% since January.",
+    "5":  "Basic food prices up 35% year-on-year. Bread 4 TL → 9 TL. Sunflower oil 15 TL → 38 TL. Chicken 35 TL/kg → 65 TL/kg. Families report skipping meals.",
+    "6":  "Small businesses in Istanbul report 40-60% drop in customer traffic. Landlords demanding rent in foreign currency. Several neighbourhood shops permanently close.",
+    "7":  "TCMB holds rates again. Erdogan reappoints Şahap Kavcıoğlu as central bank head, signalling continued unorthodox monetary policy. Markets react sharply.",
+    "8":  "Major private sector employers announce layoffs in textile, automotive and retail sectors. Unemployment applications at social security offices triple.",
+    "9":  "Municipal water and electricity bills increase 45%. Residents in Ankara receive bills double what they paid 6 months ago. Utility debt surges.",
+    "10": "Housing rents in Istanbul rise 78% year-on-year — TUIK data. Tenants served eviction notices after failing to meet demanded increases. Street homelessness visibly increases.",
+    "11": "CHP opposition mayors in Istanbul and Ankara hold emergency food distribution events. Queues stretch hundreds of metres at municipal bread shops.",
+    "12": "Dollar hits 23 TL. Gold prices surge as households convert savings. Bank withdrawals of TL reported rising as people seek to hold physical assets.",
+    "13": "Government announces minimum wage increase of 34% — second adjustment this year. Also: targeted food vouchers for lowest-income families, 500 TL/month per household.",
+    "14": "Aid vouchers begin arriving. Long queues at PTT offices. Many Q1-Q2 households receive first government cash transfer. Institutional trust briefly recovers.",
+    "15": "Multiple small protests in Ankara Çankaya, Istanbul Kadıköy over cost of living. Police present but no dispersal. Social media amplification significant.",
+    "16": "AKP government dismisses protests as 'opposition provocation'. Interior minister warns of 'provocateurs'. Protest organizers report receiving police calls.",
+    "17": "Inflation hits 72.3% annual. TCMB forced to acknowledge price stability mandate failing. IMF issues statement of concern regarding Turkish monetary policy.",
+    "18": "Spontaneous marches in 7 major cities — Izmir, Istanbul, Ankara, Bursa, Adana, Mersin, Antalya. Chants focus on food prices and wages, not political parties. Estimated 40,000 participants nationwide.",
+    "19": "Government responds: announces additional 1,000 TL one-time payment to pensioners. Critics note this covers 4 days of groceries at current prices. Trust begins declining again.",
+    "20": "Several factories in the organised industrial zones announce temporary shutdowns. Workers face unpaid leave. Labour unions organise first formal strike notices.",
+    "21": "Dollarization accelerates — businesses increasingly refuse TL for large transactions. Landlords, car dealers, jewellers quote prices in USD. Parallel economy deepening.",
+    "22": "WVS-style opinion polls show 67% of under-35 Turks considering emigration — up from 48% in January. Germany, Netherlands, UK top destinations. Skilled worker applications to EU surge.",
+    "23": "TCMB unexpectedly raises rates by 500bp to 15% — first orthodox policy move in 2 years. TL briefly strengthens. IMF and World Bank issue cautiously positive statements.",
+    "24": "Rate hike slows TL depreciation but does not reverse inflation. CPI still rising. Households feel no immediate relief — lag between policy and price reality is months.",
+    "25": "Several neighbourhoods organise informal barter networks for food staples. Community solidarity groups on WhatsApp distribute surplus produce, medicines, secondhand goods.",
+    "26": "Government announces 'austerity supplement': fuel subsidies to be phased out over 8 weeks. Natural gas prices for households to increase 40%. Winter heating costs spike.",
+    "27": "Turkish emigration data: 516,000 Turks registered as emigrants in first 9 months of 2023 — a 27% increase on same period 2022. Brain drain accelerates in tech and medicine.",
+    "28": "New budget announced: public sector wage increases capped at 25% despite 72% inflation. Civil servants hold sit-in protests outside Finance Ministry. Police form cordon.",
+    "29": "TL stabilises at 28-29 per dollar following rate hikes. But real purchasing power damage is done — wages, savings, pensions all 40-50% lower in real terms than 18 months ago.",
+    "30": "30 weeks since crisis escalated. Cumulative inflation: 85.5%. TL purchasing power down 44%. 28% of population expressed emigration intent (TÜİK). Protest movement ongoing but fragmented."
+  },
+  "crisis_timeline": [
+    {"tick": 1,  "inflation": 1.50, "unemployment_rate": 0.10, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 2,  "inflation": 1.55, "unemployment_rate": 0.10, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 3,  "inflation": 1.62, "unemployment_rate": 0.10, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 4,  "inflation": 1.68, "unemployment_rate": 0.11, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 5,  "inflation": 1.75, "unemployment_rate": 0.11, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 6,  "inflation": 1.80, "unemployment_rate": 0.12, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 7,  "inflation": 1.85, "unemployment_rate": 0.12, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 8,  "inflation": 1.90, "unemployment_rate": 0.14, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 9,  "inflation": 1.95, "unemployment_rate": 0.14, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 10, "inflation": 2.00, "unemployment_rate": 0.14, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 11, "inflation": 2.05, "unemployment_rate": 0.15, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 12, "inflation": 2.10, "unemployment_rate": 0.15, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 13, "inflation": 2.15, "unemployment_rate": 0.15, "gov_aid_active": true,  "gov_aid_amount_tl": 500},
+    {"tick": 14, "inflation": 2.20, "unemployment_rate": 0.16, "gov_aid_active": true,  "gov_aid_amount_tl": 500},
+    {"tick": 15, "inflation": 2.25, "unemployment_rate": 0.16, "gov_aid_active": true,  "gov_aid_amount_tl": 500},
+    {"tick": 16, "inflation": 2.35, "unemployment_rate": 0.17, "gov_aid_active": true,  "gov_aid_amount_tl": 500},
+    {"tick": 17, "inflation": 2.50, "unemployment_rate": 0.17, "gov_aid_active": true,  "gov_aid_amount_tl": 500},
+    {"tick": 18, "inflation": 2.72, "unemployment_rate": 0.17, "gov_aid_active": true,  "gov_aid_amount_tl": 500},
+    {"tick": 19, "inflation": 2.80, "unemployment_rate": 0.17, "gov_aid_active": true,  "gov_aid_amount_tl": 500},
+    {"tick": 20, "inflation": 2.90, "unemployment_rate": 0.18, "gov_aid_active": true,  "gov_aid_amount_tl": 500},
+    {"tick": 21, "inflation": 3.00, "unemployment_rate": 0.18, "gov_aid_active": true,  "gov_aid_amount_tl": 500},
+    {"tick": 22, "inflation": 3.10, "unemployment_rate": 0.18, "gov_aid_active": true,  "gov_aid_amount_tl": 500},
+    {"tick": 23, "inflation": 3.20, "unemployment_rate": 0.18, "gov_aid_active": true,  "gov_aid_amount_tl": 500},
+    {"tick": 24, "inflation": 3.20, "unemployment_rate": 0.18, "gov_aid_active": true,  "gov_aid_amount_tl": 500},
+    {"tick": 25, "inflation": 3.25, "unemployment_rate": 0.19, "gov_aid_active": true,  "gov_aid_amount_tl": 500},
+    {"tick": 26, "inflation": 3.30, "unemployment_rate": 0.19, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 27, "inflation": 3.35, "unemployment_rate": 0.19, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 28, "inflation": 3.40, "unemployment_rate": 0.20, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 29, "inflation": 3.45, "unemployment_rate": 0.20, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 30, "inflation": 3.50, "unemployment_rate": 0.20, "gov_aid_active": false, "gov_aid_amount_tl": 0}
+  ],
+  "backtesting": {
+    "known_protest_emergence_week": {
+      "min": 14, "max": 18,
+      "source": "Reuters/TÜİK 2023 — cost-of-living protests peaked May-June 2023, approximately 14-18 weeks after crisis escalation in January 2023"
+    },
+    "known_migration_intent_pct": {
+      "min": 22, "max": 32,
+      "source": "TÜİK 2023 mobility survey — ~28% expressed emigration intent by year end; 516,000 registered emigrants first 9 months"
+    },
+    "known_compliance_window_weeks": {
+      "min": 12, "max": 16,
+      "source": "Polling data — government trust held through first minimum wage adjustment (week 13) then declined sharply through protests (week 18)"
+    }
+  },
+  "variant_modifiers": {
+    "no_aid": {
+      "disable_gov_aid": true,
+      "description": "Government provides no economic aid package. Tests whether protest cascade emerges earlier without the week-13 trust stabiliser."
+    },
+    "early_aid": {
+      "gov_aid_start_tick": 6,
+      "description": "Aid package activates at week 6 instead of 13. Tests whether earlier intervention prevents the week-15 protest seed."
+    },
+    "severe_inflation": {
+      "inflation_multiplier": 1.3,
+      "description": "Inflation 30% higher across all ticks — simulates 2021 scenario where peak reached 110%. Tests Q3 tipping point."
+    },
+    "rate_hike_week10": {
+      "gov_aid_start_tick": 10,
+      "description": "Counterfactual: TCMB raises rates and signals orthodox policy at week 10 instead of week 23. Tests whether early monetary credibility suppresses protest cascade."
+    }
+  }
+}

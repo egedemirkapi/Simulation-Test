@@ -1,0 +1,73 @@
+{
+  "name": "Lebanon Economic Collapse 2019–2020",
+  "description": "30-week simulation of Lebanon's 2019-2020 financial collapse. Currency lost 80% of value, banks froze deposits, protests erupted October 17 2019 (week 1), hyperinflation reached 80%+ by 2020.",
+  "duration_ticks": 30,
+  "events": {
+    "1":  "October 17 — WhatsApp tax announced. Massive protests erupt in Beirut, Tripoli, Sidon within hours.",
+    "2":  "Banks close 'temporarily'. Capital controls quietly imposed. ATM withdrawals now limited to $200/week.",
+    "3":  "Prime Minister Hariri resigns. Political vacuum deepens. Pound begins losing value on black market.",
+    "5":  "Banks reopen but impose strict withdrawal caps. Dollar accounts frozen — you cannot access your USD savings.",
+    "7":  "Official rate still 1,507 LBP/USD but street rate is 2,000+. Two-tier economy begins.",
+    "9":  "Caretaker government fails to form. IMF emergency talks begin. Supermarket shelves showing shortages.",
+    "11": "Street exchange rate hits 3,000 LBP/USD. Inflation at 20% monthly. Fuel shortages begin.",
+    "13": "Banque du Liban admits reserve crisis. Formal haircut on deposits rumored. Panic buying of staples.",
+    "15": "New government formation collapses again. Street rate 4,500 LBP/USD. Pharmacies running out of medicines.",
+    "17": "August 4, 2020 — Beirut Port explosion. 220 dead, 300,000 homeless. Entire neighborhoods destroyed.",
+    "18": "Government resigns following explosion. International aid pledged but disbursement slow. Rage peaks.",
+    "20": "Street rate 8,000 LBP/USD. Monthly salary now worth ~$50 at street rate. Mass emigration intent surges.",
+    "22": "Electricity cuts reach 22 hours/day. Diesel generators only option. 55% of population below poverty line.",
+    "24": "IMF deal negotiations stall — government refuses structural reforms. No external financing available.",
+    "26": "UN: Lebanon has fastest economic collapse since 1850. 78% of population in poverty. Food insecurity acute.",
+    "28": "Street rate 12,000 LBP/USD. Central bank subsidy program ends — medicine and fuel prices triple overnight.",
+    "30": "30 weeks since October 17. 80% unemployment in some sectors. 40% of population has emigrated or plans to."
+  },
+  "crisis_timeline": [
+    {"tick": 1,  "inflation": 1.05, "unemployment_rate": 0.15, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 2,  "inflation": 1.10, "unemployment_rate": 0.15, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 3,  "inflation": 1.20, "unemployment_rate": 0.16, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 5,  "inflation": 1.35, "unemployment_rate": 0.17, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 7,  "inflation": 1.55, "unemployment_rate": 0.18, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 9,  "inflation": 1.80, "unemployment_rate": 0.20, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 11, "inflation": 2.20, "unemployment_rate": 0.22, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 13, "inflation": 2.60, "unemployment_rate": 0.24, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 15, "inflation": 3.00, "unemployment_rate": 0.26, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 17, "inflation": 3.50, "unemployment_rate": 0.28, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 18, "inflation": 3.80, "unemployment_rate": 0.30, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 20, "inflation": 4.50, "unemployment_rate": 0.33, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 22, "inflation": 5.20, "unemployment_rate": 0.36, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 24, "inflation": 6.00, "unemployment_rate": 0.38, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 26, "inflation": 7.00, "unemployment_rate": 0.40, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 28, "inflation": 8.00, "unemployment_rate": 0.42, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 30, "inflation": 9.00, "unemployment_rate": 0.45, "gov_aid_active": false, "gov_aid_amount_tl": 0}
+  ],
+  "backtesting": {
+    "known_protest_emergence_week": {
+      "min": 1, "max": 2,
+      "source": "October 17 2019 — protests erupted on day of WhatsApp tax announcement. Immediate cascade."
+    },
+    "known_migration_intent_pct": {
+      "min": 60, "max": 80,
+      "source": "Arab Barometer Wave VI Lebanon — 77.8% expressed desire to emigrate. Gallup 2020: 67% of Lebanese want to leave."
+    },
+    "known_compliance_window_weeks": {
+      "min": 0, "max": 3,
+      "source": "Unlike Turkey, Lebanon had near-zero compliance window — institutional trust was already near zero before crisis."
+    }
+  },
+  "variant_modifiers": {
+    "with_imf_deal": {
+      "gov_aid_start_tick": 14,
+      "gov_aid_amount_tl": 8000,
+      "description": "IMF deal reached at week 14 with $10bn package. Tests whether external financing could have broken collapse."
+    },
+    "no_explosion": {
+      "description": "Counterfactual: Beirut port explosion does not occur. Removes the tick 17-18 shock spike.",
+      "inflation_override_ticks": {
+        "17": 3.20,
+        "18": 3.40
+      }
+    }
+  },
+  "country_profile": "LBN",
+  "notes": "Lebanon is the critical second validation. Key differences from Turkey: (1) protests emerged WEEK 1 not week 10-16 — trust was already near zero; (2) migration intent is historically extreme (78% AB data); (3) no government aid at any point — institutions collapsed. If the model produces week 1-2 protest cascade and >60% migration intent for Lebanon while producing week 10-16 for Turkey, the model has demonstrated it responds to who the population is, not just the economic shock."
+}

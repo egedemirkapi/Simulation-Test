@@ -1,0 +1,55 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+*.egg
+# Virtualenv
+venv/
+env/
+ENV/
+.venv/
+# Env
+.env
+.env.local
+.env.production
+.env.development
+.env.test
+# Test/coverage
+.coverage
+.pytest_cache/
+htmlcov/
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+# Logs
+*.log
+
+# Project-specific
+fly-sim/.env
+human-sim/.env
+**/results/
+*.dta
+*.sav
+*.jsonl
+Arab*Barometer*/
+NIG_R10*/
+*.csv
+

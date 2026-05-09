@@ -1,0 +1,42 @@
+{
+  "name": "Food Supply Disruption",
+  "description": "30-week scenario where a supply chain collapse drives food prices up 200% while incomes remain flat. Government responds with food vouchers rather than cash. Tests whether agents prioritise food security over financial protection.",
+  "duration_ticks": 30,
+  "events": {
+    "1":  "Kuraklık ve ithalat kısıtlamaları haberleri yayıldı. Marketlerde temel gıdalar azalmaya başladı.",
+    "3":  "Temel gıda fiyatları %40 arttı. Ekmek stoklama başladı.",
+    "5":  "Süpermarket rafları boşaldı. Hükümet stok biriktirmeyi yasakladı.",
+    "8":  "Gıda ithalatı kısıtlandı. Tarım bakanlığı 'dağıtım kontrolü' ilan etti.",
+    "10": "Mahalle fırınları kapandı. Unun yarısı devlet dağıtım noktalarında.",
+    "13": "Hükümet gıda kuponu sistemi başlattı. Q1-Q2 hanelere haftalık kupon.",
+    "15": "Kara borsa fiyatları resmi fiyatların 3 katı. Komşular birbirine yardım ediyor.",
+    "18": "Gıda fiyatları %120 arttı. Beslenme bozuklukları haberleri çıktı.",
+    "20": "Gıda dağıtım noktaları önünde kalabalık protestolar.",
+    "23": "Uluslararası insani yardım kuruluşları Türkiye'ye gıda yardımı gönderdi.",
+    "25": "Hasat mevsimi başladı, hafif rahatlama. Ancak fiyatlar hâlâ yüksek.",
+    "28": "Hükümet ithalat kısıtlamalarını kaldırdı. Fiyatlar yavaş düşmeye başladı.",
+    "30": "Kriz 30. haftasında. Gıda fiyatları taban seviyenin %180 üzerinde."
+  },
+  "crisis_timeline": [
+    {"tick": 1,  "inflation": 1.20, "unemployment_rate": 0.10, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 3,  "inflation": 1.60, "unemployment_rate": 0.10, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 5,  "inflation": 2.00, "unemployment_rate": 0.11, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 8,  "inflation": 2.30, "unemployment_rate": 0.12, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 10, "inflation": 2.60, "unemployment_rate": 0.13, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 13, "inflation": 2.80, "unemployment_rate": 0.13, "gov_aid_active": true,  "gov_aid_amount_tl": 3000},
+    {"tick": 15, "inflation": 3.00, "unemployment_rate": 0.15, "gov_aid_active": true,  "gov_aid_amount_tl": 3000},
+    {"tick": 18, "inflation": 3.20, "unemployment_rate": 0.16, "gov_aid_active": true,  "gov_aid_amount_tl": 3000},
+    {"tick": 20, "inflation": 3.20, "unemployment_rate": 0.17, "gov_aid_active": true,  "gov_aid_amount_tl": 3000},
+    {"tick": 23, "inflation": 3.00, "unemployment_rate": 0.17, "gov_aid_active": true,  "gov_aid_amount_tl": 4000},
+    {"tick": 25, "inflation": 2.70, "unemployment_rate": 0.16, "gov_aid_active": true,  "gov_aid_amount_tl": 4000},
+    {"tick": 28, "inflation": 2.40, "unemployment_rate": 0.15, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 30, "inflation": 2.80, "unemployment_rate": 0.15, "gov_aid_active": false, "gov_aid_amount_tl": 0}
+  ],
+  "backtesting": {},
+  "variant_modifiers": {
+    "no_aid": {
+      "disable_gov_aid": true,
+      "description": "No food vouchers issued. Severe food insecurity drives early collective action."
+    }
+  }
+}

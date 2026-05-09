@@ -1,0 +1,46 @@
+{
+  "name": "Political Repression Scenario",
+  "description": "30-week scenario where a government enacts emergency powers and suppresses dissent. Economic conditions are moderate but political freedoms are constrained. Tests compliance vs resistance dynamics. PROTEST action carries implicit risk — modelled through stress cost. COMPLY becomes coerced rather than voluntary.",
+  "duration_ticks": 30,
+  "events": {
+    "1":  "Hükümet 'olağanüstü hal' ilan etti. Gösteriler yasaklandı.",
+    "3":  "Muhalefet liderleri gözaltına alındı. Sosyal medya kısıtlamaları başladı.",
+    "5":  "Sokağa çıkma yasağı bazı mahallelerde uygulanıyor. İşe gitmenin bile zorlaştı.",
+    "8":  "Vatandaşlar muhbirlere karşı dikkatli olmak zorunda. Komşular birbirinden kaçıyor.",
+    "10": "Ekonomi de bozulmaya başladı. İş yerlerinin %20'si kapandı.",
+    "13": "Devlet 'destek paketi' açıkladı — COMPLY edenler yardım alıyor.",
+    "15": "Bazı mahallelerden direniş haberleri geliyor. Polis müdahalesi sert.",
+    "18": "Uluslararası baskılar artıyor ama hükümet geri adım atmıyor.",
+    "20": "Yeraltı ağları organize olmaya başladı. Kaçak toplantılar yapılıyor.",
+    "23": "Baskı biraz hafifliyor. Bazı kısıtlamalar gevşetildi.",
+    "25": "Muhalefet grupları yeniden toplanıyor. Kamuoyu baskısı artıyor.",
+    "28": "Hükümet müzakere teklifinde bulundu. Güven henüz yok.",
+    "30": "Durum hâlâ belirsiz. 30 haftalık baskı sonrasında toplum yorgun."
+  },
+  "crisis_timeline": [
+    {"tick": 1,  "inflation": 1.10, "unemployment_rate": 0.10, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 3,  "inflation": 1.15, "unemployment_rate": 0.12, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 5,  "inflation": 1.20, "unemployment_rate": 0.14, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 8,  "inflation": 1.30, "unemployment_rate": 0.17, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 10, "inflation": 1.40, "unemployment_rate": 0.20, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 13, "inflation": 1.45, "unemployment_rate": 0.20, "gov_aid_active": true,  "gov_aid_amount_tl": 4000},
+    {"tick": 15, "inflation": 1.50, "unemployment_rate": 0.22, "gov_aid_active": true,  "gov_aid_amount_tl": 4000},
+    {"tick": 18, "inflation": 1.55, "unemployment_rate": 0.22, "gov_aid_active": true,  "gov_aid_amount_tl": 4000},
+    {"tick": 20, "inflation": 1.55, "unemployment_rate": 0.22, "gov_aid_active": true,  "gov_aid_amount_tl": 4000},
+    {"tick": 23, "inflation": 1.50, "unemployment_rate": 0.20, "gov_aid_active": true,  "gov_aid_amount_tl": 4000},
+    {"tick": 25, "inflation": 1.45, "unemployment_rate": 0.18, "gov_aid_active": true,  "gov_aid_amount_tl": 4000},
+    {"tick": 28, "inflation": 1.40, "unemployment_rate": 0.17, "gov_aid_active": false, "gov_aid_amount_tl": 0},
+    {"tick": 30, "inflation": 1.40, "unemployment_rate": 0.17, "gov_aid_active": false, "gov_aid_amount_tl": 0}
+  ],
+  "backtesting": {},
+  "variant_modifiers": {
+    "no_aid": {
+      "disable_gov_aid": true,
+      "description": "No coercive aid package. Removes state leverage on compliance behaviour."
+    },
+    "lifted_early": {
+      "gov_aid_start_tick": 5,
+      "description": "Repression lifted at week 5. Tests how quickly collective action emerges when constraints removed."
+    }
+  }
+}
